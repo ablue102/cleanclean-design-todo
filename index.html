@@ -194,7 +194,7 @@ const ref = F.doc(db, 'designTodo', 'main');
 let user = null, unsub = null, editing = false, lastRemote = '';
 
 $('btnIn').onclick = async () => {
-  const p = new A.GoogleAuthProvider(); p.setCustomParameters({ hd: 'skyspring.tw', prompt: 'select_account' });
+  const p = new A.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' });
   try { await A.signInWithPopup(auth, p); } catch (e) { gateMsg.innerHTML = '登入失敗：' + (e.code || e.message); }
 };
 $('btnOut').onclick = () => A.signOut(auth);
