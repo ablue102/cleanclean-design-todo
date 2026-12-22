@@ -190,7 +190,7 @@ const [{ initializeApp }, A, F] = await Promise.all([
 ]);
 const fb = initializeApp(firebaseConfig);
 const auth = A.getAuth(fb), db = F.getFirestore(fb);
-const ref = F.doc(db, 'jingjing', 'designTodo');
+const ref = F.doc(db, 'designTodo', 'main');
 let user = null, unsub = null, editing = false, lastRemote = '';
 
 $('btnIn').onclick = async () => {
